@@ -1,0 +1,51 @@
+{
+  "name": "gemini-devkit",
+  "version": "1.0.0",
+  "description": "A secure CLI tool that bridges Google's Gemini AI with local development environments",
+  "main": "lib/index.js",
+  "bin": {
+    "devkit": "./bin/devkit.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node src/index.ts",
+    "test": "vitest",
+    "test:watch": "vitest --watch",
+    "lint": "eslint src/**/*.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "gemini",
+    "development",
+    "typescript"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@google/genai": "^1.28.0",
+    "chalk": "^5.3.0",
+    "commander": "^12.1.0",
+    "diff": "^5.2.0",
+    "inquirer": "^10.1.8",
+    "keytar": "^7.9.0",
+    "minimatch": "^10.0.1",
+    "ora": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/diff": "^5.2.0",
+    "@types/inquirer": "^9.0.7",
+    "@types/minimatch": "^5.0.5",
+    "@types/node": "^20.14.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.1",
+    "@typescript-eslint/parser": "^8.0.1",
+    "eslint": "^9.9.0",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

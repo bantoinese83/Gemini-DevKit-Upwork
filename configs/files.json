@@ -1,0 +1,14 @@
+{
+  "denyReadByDefault": true,
+  "allowedReadFiles": [
+    "src/**/*",
+    "package.json",
+    "tsconfig.json",
+    "*.md"
+  ],
+  "denyWriteByDefault": true,
+  "allowedWriteFiles": [
+    "src/**/*",
+    "*.md"
+  ]
+}
