@@ -37,7 +37,7 @@ npm install -g gemini-devkit
 
 ### Build from source
 ```bash
-git clone <repository-url>
+git clone https://github.com/bantoinese83/Gemini-DevKit-Upwork.git
 cd gemini-devkit
 npm install
 npm run build
